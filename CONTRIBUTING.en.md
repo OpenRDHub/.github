@@ -10,6 +10,11 @@ Start with the [organization profile](https://github.com/OpenRDHub) and choose t
 - Community documents: visit the public [community repository](https://github.com/OpenRDHub/community) and participate through Issues, PRs, or Discussions. Intake contacts and feedback arrangements remain unconfirmed.
 - Organization profile and default rules: changes belong in [.github](https://github.com/OpenRDHub/.github), not unrelated project bug reports.
 
+## Language & IP Conventions
+
+- **PR titles, commit messages & branch names**: prefer English Conventional Commits (e.g. `feat: ...`, `docs: ...`, `fix: ...`); PR bodies and Issues may be in Chinese or English.
+- **Licensing & attribution**: see [`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md). Report security or privacy issues privately per [`SECURITY.md`](SECURITY.md).
+
 ## Sending changes
 
 Small independent fixes may go directly to a PR. Link an existing Issue when applicable; describe source, output and acceptance for larger work. Check the receiving repository and branch. A personal fork is a valid source.
