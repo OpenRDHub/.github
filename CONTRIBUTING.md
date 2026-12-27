@@ -10,6 +10,11 @@
 - 社区公共文档：到公开的 [community](https://github.com/OpenRDHub/community) 查阅说明，通过 Issue、PR 或 Discussions 参与；接待人和反馈安排仍待确认。
 - 组织主页和默认规则：在 [.github](https://github.com/OpenRDHub/.github) 提交修改，不把普通项目问题送到这里。
 
+## 语言与授权规范
+
+- **PR / Commit / 分支名**：优先使用英文（如 `feat: ...`、`docs: ...`、`fix: ...`）；PR 正文与 Issue 可用中文或英文。
+- **许可与署名**：贡献前请阅读 [`docs/ip-and-attribution-guide.md`](docs/ip-and-attribution-guide.md)；发现隐私或安全误传请参考 [`SECURITY.md`](SECURITY.md)。
+
 ## 提交修改
 
 独立小修正可以直接发 PR。已有 Issue 就链接它；大的修改说明来源、产出和验收。确认接收仓库及目标分支，个人 fork 可以作为代码来源。
